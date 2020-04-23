@@ -1,8 +1,6 @@
-## Concepts
+## Core Concepts
 
-### Core Concepts
-
-#### Generator
+### Generator
 
 The *Generator* is the main component of MicroGen. This is a generic implementation that is bundled in the Core.
 The *Generator* is responsible of processing the main configuration provided by the configuration file, and instantiating all the underlying sub-components such as Packager, Package and others.
@@ -15,15 +13,15 @@ The main input information that are used by the *Generator* are:
 - vars: key/value list of variables 
 - packages: key/value list of package definition
 
-#### Packager
+### Packager
 
 ...
 
-#### Package
+### Package
 
 ...
 
-### Additional Concepts
+## Additional Concepts
 
 In addition to core concepts, as MicroGen is extensible, some plugins add other concepts.
 You can find the definition of all additional concepts in each of the plugins dedicated documentation
