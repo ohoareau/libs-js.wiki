@@ -1,3 +1,16 @@
+## Preamble
+
+Code Generation is an old topic and not a new one. MicroGen is yet an other tool to generate code.
+MicroGen is probably not the best one to handle all case in all context. It is well suited for generating directory structure of project source code in a multi-package/project repository, often called **mono-repository**.
+
+The main workflow of the MicroGen tools is as easy as :
+
+1. read the config file
+2. modelize in memory the list of packages to generate
+3. for each package modelized, each having a specific type, trigger the generation of this package using the specific packager that will return the list of files to generate
+4. merge the complete list of files to generate returned by all the packagers
+5. generate each file in the list in the same directory structure (i.e. in the target directory)
+
 ## Core Concepts
 
 ### Generator
@@ -15,11 +28,18 @@ The main input information that are used by the *Generator* are:
 
 ### Packager
 
-...
+A **Packager** is a factory that will instantiate a dedicated **Package** for the requested type for a package.
 
 ### Package
 
-...
+A **Package** is the model entity (in memory) that describe a specific package to generate. It is instantiated by the **Packager** (specialized by type).
+There are different implementations of **Package** depending on the Packager that was used.
+
+A **Package** is a plugin that will handle a specific type of package. For instance, if you want to generate an AWS Lambda compatible Python project, you will use the Package specialized for that. The same if you want to generate an AWS Lambda compatible JS package.
+
+Each **Package** is implemented differently and is responsible of reading the configuration provided for the package and returning the list of files to create with a creator function for each of it.
+
+It is important to understand that the generation of files is not directly triggered by the **Package**, instead a **Package** is supposed to return the list of files to generate, and the generation will be processed by the main component: the **Generator**.
 
 ## Additional Concepts
 
