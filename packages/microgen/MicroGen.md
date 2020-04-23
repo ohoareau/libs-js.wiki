@@ -39,4 +39,4 @@ Directly
 
 ### Design Principles
 
-Before diving into the features, we recommend discovering all the concepts behind MicroGen: [Discover MicroGen Concepts](MicroGen-Concepts.md)
+Before diving into the features, we recommend discovering all the concepts behind MicroGen: [Discover MicroGen Concepts](./MicroGen-Concepts)

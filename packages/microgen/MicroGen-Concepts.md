@@ -28,4 +28,4 @@ The main input information that are used by the *Generator* are:
 In addition to core concepts, as MicroGen is extensible, some plugins add other concepts.
 You can find the definition of all additional concepts in each of the plugins dedicated documentation
 
-[Plugins Documentation](plugins/Plugins.md)
+[Plugins Documentation](plugins/Plugins)
