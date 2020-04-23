@@ -1,4 +1,4 @@
 ## Top Projects
 
-* [MicroGen](packages/microgen/Home)
-* [MicroLib](packages/microlib/Home)
+* [MicroGen](packages/microgen/MicroGen)
+* [MicroLib](packages/microlib/MicroLib)
