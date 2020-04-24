@@ -52,6 +52,7 @@
                             operations: {
                                 create: {},
                                 update: {},
+                                find: {},
                                 createAuthToken: {
                                     backend: '@auth',
                                     hooks: {
