@@ -8,10 +8,12 @@
             handlers: {
                 handler: {
                     type: 'apigateway',
-                    routes: {
-                        'POST /auth-tokens': 'user_user_createAuthToken',
-                        'POST /refresh-tokens': 'user_user_refreshAuthToken',
-                        ...
+                    vars: {
+                        routes: {
+                            'POST /auth-tokens': 'user_user_createAuthToken',
+                            'POST /refresh-tokens': 'user_user_refreshAuthToken',
+                            ...
+                        },
                     },
                 },
             },
