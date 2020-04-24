@@ -1,5 +1,14 @@
 ## JWT Authentication in Api Gateway JS Lambda
 
+### Environment Variables
+
+| Name | Required | Default Value |
+|---|---|---|
+| JWT_TOKEN_DURATION | false | 3600 |
+| JWT_REFRESH_TOKEN_DURATION | false | 7 * 24 * 3600 |
+| JWT_SECRET | false (but recommanded to set) | the-very-secret-secret |
+| JWT_REFRESH_SECRET | false (but recommanded to set) | the-very-secret-secret-number-2 |
+
 ### microgen.js
 
     ...
