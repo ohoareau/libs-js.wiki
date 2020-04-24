@@ -13,7 +13,7 @@
                         ...
                         user: {
                             backends: [
-                                {type: 'backend', name: 'backend', realName: '@dynamoose', tableName: 'MyUserTable'},
+                                {type: 'backend', name: 'dynamoose', realName: '@dynamoose', tableName: 'MyUserTable'},
                             ],
                             ...
                         },
