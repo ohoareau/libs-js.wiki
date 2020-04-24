@@ -14,10 +14,17 @@
     ...
     packages: {
         mypackage: {
+            vars: {
+                dependencies: {
+                    jsonwebtoken: '^8.5.1',
+                    ...
+                }
+            }
             handlers: {
                 handler: {
                     type: 'apigateway',
                     vars: {
+                        jwt: true,
                         routes: {
                             'POST /auth-tokens': 'user_user_createAuthToken',
                             'POST /refresh-tokens': 'user_user_refreshAuthToken',
