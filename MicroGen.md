@@ -54,11 +54,13 @@ To use a custom local plugin, just create directory anywhere in your project (ex
 ### General Plugin Activation Method
 
 To enable any plugin available in your project (either a local plugin or a package.json dependency plugin), just edit your `microgen.js` configuration file:
+The `./.microgen` directory is automatically loaded as a plugin if it exists, no need to add it.
 
     module.exports = {
         plugins: [
-            './.microgen'   <== use that line to activate a local plugin (with the name of the directory)
+            './some-where-in-my-project'   <== use that line to activate a local plugin (with the name of the directory) should start with a '.'
             '@ohoareau/microgen-plugin-js-lambda', <== use that type of line for community plugin referenced in your package.json
+            'js-lambda', <== use that type of line for popular community plugin referenced in your package.json (hosted with @ohoareau/microgen-plugin-* prefix)
             ...
         ],
         packages: {

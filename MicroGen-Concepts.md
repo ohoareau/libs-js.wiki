@@ -26,6 +26,11 @@ The main input information that are used by the *Generator* are:
 - vars: key/value list of variables 
 - packages: key/value list of package definition
 
+### Plugin
+
+The *Generator* can have multiple plugins that enable packagers.
+See [Plugins](MicroGen-Plugins).
+
 ### Packager
 
 A **Packager** is a factory that will instantiate a dedicated **Package** for the requested type for a package.

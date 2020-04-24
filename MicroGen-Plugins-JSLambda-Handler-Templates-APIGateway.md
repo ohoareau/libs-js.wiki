@@ -9,10 +9,13 @@ This template will generate a specific handler that will handle properly this ty
  
 ### Example (microgen.js)
 
+    plugins: [
+        'js-lambda',
+    ],
     ...
     packages: {
         mypackage: {
-            type: 'js_lambda',
+            type: 'js-lambda',
             handlers: {
                 handler: {
                     type: 'apigateway',

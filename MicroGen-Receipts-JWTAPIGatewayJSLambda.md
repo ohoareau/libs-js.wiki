@@ -11,9 +11,13 @@
 
 ### microgen.js
 
+    plugins: [
+        'js-lambda',
+    ],
     ...
     packages: {
         mypackage: {
+            type: 'js-lambda',
             vars: {
                 dependencies: {
                     jsonwebtoken: '^8.5.1',
