@@ -12,7 +12,7 @@
 ### microgen.js
 
     plugins: [
-        'js-lambda',
+        '@js-lambda',
     ],
     ...
     packages: {

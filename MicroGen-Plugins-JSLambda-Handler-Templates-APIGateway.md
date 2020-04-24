@@ -10,7 +10,7 @@ This template will generate a specific handler that will handle properly this ty
 ### Example (microgen.js)
 
     plugins: [
-        'js-lambda',
+        '@js-lambda',
     ],
     ...
     packages: {

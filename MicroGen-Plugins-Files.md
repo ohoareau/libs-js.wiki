@@ -3,7 +3,7 @@
 ### microgen.js
 
     plugins: [
-        'files',
+        '@files',
     ],
     packages: {
         mypackage: {

@@ -60,7 +60,7 @@ The `./.microgen` directory is automatically loaded as a plugin if it exists, no
         plugins: [
             './some-where-in-my-project'   <== use that line to activate a local plugin (with the name of the directory) should start with a '.'
             '@ohoareau/microgen-plugin-js-lambda', <== use that type of line for community plugin referenced in your package.json
-            'js-lambda', <== use that type of line for popular community plugin referenced in your package.json (hosted with @ohoareau/microgen-plugin-* prefix)
+            '@js-lambda', <== use that type of line for popular community plugin referenced in your package.json (hosted with @ohoareau/microgen-plugin-* prefix)
             ...
         ],
         packages: {
