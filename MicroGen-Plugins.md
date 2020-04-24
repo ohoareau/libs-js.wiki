@@ -1,3 +1,3 @@
 ## Plugins Documentation
 
-@todo
+* [JS Lambda](Microgen-Plugins-JSLambda)
