@@ -40,3 +40,7 @@ Directly
 ### Design Principles
 
 Before diving into the features, we recommend discovering all the concepts behind MicroGen: [Discover MicroGen Concepts](MicroGen-Concepts)
+
+### Receipts
+
+We provide some useful [Receipts](MicroGen-Receipts) to implement popular use cases.
